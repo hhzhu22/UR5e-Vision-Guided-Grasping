@@ -1,7 +1,7 @@
 # Vision-guided pick and place on a UR5e
 
 **Junwei Zhu** · MSc dissertation project · Nanyang Technological University, Singapore  
-[中文说明](README.zh-CN.md) · [Full-resolution video](demo.mp4) · [Trial data](trials.csv) · [Python analysis](review_trials.py)
+[Hardware demo (MP4)](demo.mp4) · [Trial data](trials.csv) · [Python analysis](review_trials.py)
 
 <table>
 <tr>
@@ -77,4 +77,4 @@ This changes the offline threshold. The recorded outcomes stay fixed. A wider th
 
 The public code reproduces the analysis from rounded, de-identified distances. The hardware controller, calibration files and full session logs remain private. The segmentation model, sensor SDK and robot platform are third-party components. My contribution covers their integration with the manipulation workflow, physical experiments and analysis.
 
-[Junwei Zhu](https://github.com/hhzhu22) · [中文项目说明](README.zh-CN.md)
+[Junwei Zhu](https://github.com/hhzhu22) · [Analysis tests](test_review.py)
